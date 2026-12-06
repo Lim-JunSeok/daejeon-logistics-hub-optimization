@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_98989d331d741971440c89a3a51ac389 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+    <div style="position: fixed; bottom: 30px; left: 30px; z-index: 1000;
+                background: white; padding: 10px 14px; border: 1px solid #999;
+                border-radius: 6px; font-size: 13px; line-height: 1.6;">
+      <b>대전 강건 물류거점 후보지</b><br>
+      <span style="color:red">●</span> 강건해 (grid_328, 서구 월평동)<br>
+      <span style="color:blue">●</span> 그 외 최종 후보 16곳
+    </div>
+    
+    
+            <div class="folium-map" id="map_98989d331d741971440c89a3a51ac389" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_98989d331d741971440c89a3a51ac389 = L.map(
+                "map_98989d331d741971440c89a3a51ac389",
+                {
+                    center: [36.35, 127.38],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_d991d28f9cbf954351f9f4434bfe008f = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_d991d28f9cbf954351f9f4434bfe008f.addTo(map_98989d331d741971440c89a3a51ac389);
+        
+    
+            var marker_8a1c4488454aa95851377774612a87a2 = L.marker(
+                [36.29801801801801, 127.32796399954007],
+                {
+}
+            ).addTo(map_98989d331d741971440c89a3a51ac389);
+        
+    
+            var icon_cf43e44dfcc2f76dc8bc3025d723af4e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e783c08bd7bbcbb2eaf18a37be3fcab7 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1ba8f6abd877fd4c07248406f2e66d6e = $(`<div id="html_1ba8f6abd877fd4c07248406f2e66d6e" style="width: 100.0%; height: 100.0%;">         <b>대전광역시 서구 관저동 1144</b><br>         공시지가: 1,361,000원/㎡<br>         최근접 IC: 서대전IC (0.70km)                  </div>`)[0];
+                popup_e783c08bd7bbcbb2eaf18a37be3fcab7.setContent(html_1ba8f6abd877fd4c07248406f2e66d6e);
+            
+        
+
+        marker_8a1c4488454aa95851377774612a87a2.bindPopup(popup_e783c08bd7bbcbb2eaf18a37be3fcab7)
+        ;
+
+        
+    
+    
+            marker_8a1c4488454aa95851377774612a87a2.bindTooltip(
+                `<div>
+                     대전광역시 서구 관저동 1144
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_8a1c4488454aa95851377774612a87a2.setIcon(icon_cf43e44dfcc2f76dc8bc3025d723af4e);
+            
+    
+            var marker_5eb89b05db3e93e66f65e26b5dcd73ca = L.marker(
+                [36.35657657657655, 127.4454127976084],
+                {
+}
+            ).addTo(map_98989d331d741971440c89a3a51ac389);
+        
+    
+            var icon_13f344ac9fcac4adebdb69632a6dfd13 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_800f2a854edcf34f5056454fa1479828 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_23751d141291117dd092f14f7603a032 = $(`<div id="html_23751d141291117dd092f14f7603a032" style="width: 100.0%; height: 100.0%;">         <b>대전광역시 대덕구 비래동 520</b><br>         공시지가: 363,300원/㎡<br>         최근접 IC: 대전IC (0.91km)                  </div>`)[0];
+                popup_800f2a854edcf34f5056454fa1479828.setContent(html_23751d141291117dd092f14f7603a032);
+            
+        
+
+        marker_5eb89b05db3e93e66f65e26b5dcd73ca.bindPopup(popup_800f2a854edcf34f5056454fa1479828)
+        ;
+
+        
+    
+    
+            marker_5eb89b05db3e93e66f65e26b5dcd73ca.bindTooltip(
+                `<div>
+                     대전광역시 대덕구 비래동 520
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_5eb89b05db3e93e66f65e26b5dcd73ca.setIcon(icon_13f344ac9fcac4adebdb69632a6dfd13);
+            
+    
+            var marker_ed80eca92c510887a6e16a20c6f76d2c = L.marker(
+                [36.35657657657655, 127.43422719779235],
+                {
+}
+            ).addTo(map_98989d331d741971440c89a3a51ac389);
+        
+    
+            var icon_0d4dc31792a2d62ee73126034a0466bd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d2e1181d43bfd178e0639aaf22af2c25 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c1903e54c66c7b2e8f848917eb8911c4 = $(`<div id="html_c1903e54c66c7b2e8f848917eb8911c4" style="width: 100.0%; height: 100.0%;">         <b>대전광역시 동구 용전동 230</b><br>         공시지가: 가격정보 없음<br>         최근접 IC: 대전IC (1.69km)                  </div>`)[0];
+                popup_d2e1181d43bfd178e0639aaf22af2c25.setContent(html_c1903e54c66c7b2e8f848917eb8911c4);
+            
+        
+
+        marker_ed80eca92c510887a6e16a20c6f76d2c.bindPopup(popup_d2e1181d43bfd178e0639aaf22af2c25)
+        ;
+
+        
+    
+    
+            marker_ed80eca92c510887a6e16a20c6f76d2c.bindTooltip(
+                `<div>
+                     대전광역시 동구 용전동 230
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ed80eca92c510887a6e16a20c6f76d2c.setIcon(icon_0d4dc31792a2d62ee73126034a0466bd);
+            
+    
+            var marker_9247b7c2c47a965d62aaa53327cc3cb3 = L.marker(
+                [36.30252252252251, 127.34474239926412],
+                {
+}
+            ).addTo(map_98989d331d741971440c89a3a51ac389);
+        
+    
+            var icon_6f5f3c486736d2ee06aaa45331982217 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7ccf2b5bf99275a1d6b83222ef442fd9 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7c7bf25ced190a4a3f95d6f574c6859d = $(`<div id="html_7c7bf25ced190a4a3f95d6f574c6859d" style="width: 100.0%; height: 100.0%;">         <b>대전광역시 서구 관저동 1507</b><br>         공시지가: 가격정보 없음<br>         최근접 IC: 서대전IC (1.96km)                  </div>`)[0];
+                popup_7ccf2b5bf99275a1d6b83222ef442fd9.setContent(html_7c7bf25ced190a4a3f95d6f574c6859d);
+            
+        
+
+        marker_9247b7c2c47a965d62aaa53327cc3cb3.bindPopup(popup_7ccf2b5bf99275a1d6b83222ef442fd9)
+        ;
+
+        
+    
+    
+            marker_9247b7c2c47a965d62aaa53327cc3cb3.bindTooltip(
+                `<div>
+                     대전광역시 서구 관저동 1507
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_9247b7c2c47a965d62aaa53327cc3cb3.setIcon(icon_6f5f3c486736d2ee06aaa45331982217);
+            
+    
+            var marker_759e83caf6e44d49f649e1b92dda0352 = L.marker(
+                [36.347567567567545, 127.35592799908017],
+                {
+}
+            ).addTo(map_98989d331d741971440c89a3a51ac389);
+        
+    
+            var icon_e1983ae4ff151ae87009c7a70c55700d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "star",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5688c4ed2059f2fbda5e6736eea6f546 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1fca74e181a0f8f4343aa970154c6ced = $(`<div id="html_1fca74e181a0f8f4343aa970154c6ced" style="width: 100.0%; height: 100.0%;">         <b>대전광역시 서구 월평동 138</b><br>         공시지가: 616,700원/㎡<br>         최근접 IC: 유성IC (2.89km)         <br><b style='color:red'>★ 강건해 (P=3,5,7,10 전 구간 선택)</b>         </div>`)[0];
+                popup_5688c4ed2059f2fbda5e6736eea6f546.setContent(html_1fca74e181a0f8f4343aa970154c6ced);
+            
+        
+
+        marker_759e83caf6e44d49f649e1b92dda0352.bindPopup(popup_5688c4ed2059f2fbda5e6736eea6f546)
+        ;
+
+        
+    
+    
+            marker_759e83caf6e44d49f649e1b92dda0352.bindTooltip(
+                `<div>
+                     대전광역시 서구 월평동 138
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_759e83caf6e44d49f649e1b92dda0352.setIcon(icon_e1983ae4ff151ae87009c7a70c55700d);
+            
+    
+            var marker_3ab23c3a2821cac8c81c490e3f818004 = L.marker(
+                [36.38360360360357, 127.305592799908],
+                {
+}
+            ).addTo(map_98989d331d741971440c89a3a51ac389);
+        
+    
+            var icon_be570fe227940ed82152a35f01cf8959 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1d47e23eebe9f3622201d52526216980 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_606e752941e65a79ee3daacaba5ef413 = $(`<div id="html_606e752941e65a79ee3daacaba5ef413" style="width: 100.0%; height: 100.0%;">         <b>대전광역시 유성구 지족동 1067</b><br>         공시지가: 가격정보 없음<br>         최근접 IC: 유성IC (3.14km)                  </div>`)[0];
+                popup_1d47e23eebe9f3622201d52526216980.setContent(html_606e752941e65a79ee3daacaba5ef413);
+            
+        
+
+        marker_3ab23c3a2821cac8c81c490e3f818004.bindPopup(popup_1d47e23eebe9f3622201d52526216980)
+        ;
+
+        
+    
+    
+            marker_3ab23c3a2821cac8c81c490e3f818004.bindTooltip(
+                `<div>
+                     대전광역시 유성구 지족동 1067
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_3ab23c3a2821cac8c81c490e3f818004.setIcon(icon_be570fe227940ed82152a35f01cf8959);
+            
+    
+            var marker_d5367822075672960f4792d0804a5435 = L.marker(
+                [36.32504504504503, 127.31118559981604],
+                {
+}
+            ).addTo(map_98989d331d741971440c89a3a51ac389);
+        
+    
+            var icon_e7965e90197bc532db63073c57ff4fbb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1a6f173ca359ecf1d23415676439fc56 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a211bd73995eaaec57ba7779d1a1e105 = $(`<div id="html_a211bd73995eaaec57ba7779d1a1e105" style="width: 100.0%; height: 100.0%;">         <b>대전광역시 유성구 계산동 167-6</b><br>         공시지가: 294,300원/㎡<br>         최근접 IC: 서대전IC (3.98km)                  </div>`)[0];
+                popup_1a6f173ca359ecf1d23415676439fc56.setContent(html_a211bd73995eaaec57ba7779d1a1e105);
+            
+        
+
+        marker_d5367822075672960f4792d0804a5435.bindPopup(popup_1a6f173ca359ecf1d23415676439fc56)
+        ;
+
+        
+    
+    
+            marker_d5367822075672960f4792d0804a5435.bindTooltip(
+                `<div>
+                     대전광역시 유성구 계산동 167-6
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_d5367822075672960f4792d0804a5435.setIcon(icon_e7965e90197bc532db63073c57ff4fbb);
+            
+    
+            var marker_2c5b814c93e4712fa2b0654814f80ed3 = L.marker(
+                [36.32954954954953, 127.43422719779235],
+                {
+}
+            ).addTo(map_98989d331d741971440c89a3a51ac389);
+        
+    
+            var icon_d0c143f7419f25d0b1a598567c66853b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d9010f6f16c9a8f1d3ea9b7622429157 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ab2e6fd4a4ef50d6048bcf71214db2c7 = $(`<div id="html_ab2e6fd4a4ef50d6048bcf71214db2c7" style="width: 100.0%; height: 100.0%;">         <b>대전광역시 동구 정동 1-8</b><br>         공시지가: 1,562,000원/㎡<br>         최근접 IC: 대전IC (4.05km)                  </div>`)[0];
+                popup_d9010f6f16c9a8f1d3ea9b7622429157.setContent(html_ab2e6fd4a4ef50d6048bcf71214db2c7);
+            
+        
+
+        marker_2c5b814c93e4712fa2b0654814f80ed3.bindPopup(popup_d9010f6f16c9a8f1d3ea9b7622429157)
+        ;
+
+        
+    
+    
+            marker_2c5b814c93e4712fa2b0654814f80ed3.bindTooltip(
+                `<div>
+                     대전광역시 동구 정동 1-8
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2c5b814c93e4712fa2b0654814f80ed3.setIcon(icon_d0c143f7419f25d0b1a598567c66853b);
+            
+    
+            var marker_930481cbff048cb3bd8ba5bce681462c = L.marker(
+                [36.32054054054053, 127.4454127976084],
+                {
+}
+            ).addTo(map_98989d331d741971440c89a3a51ac389);
+        
+    
+            var icon_16c4329ee5e8b7ca8d892bbe0fa6d7df = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5cf6b9e3526a249057fc12ca11dcfbfb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5382c68a49c1b12f875aece80bcbe57e = $(`<div id="html_5382c68a49c1b12f875aece80bcbe57e" style="width: 100.0%; height: 100.0%;">         <b>대전광역시 동구 신흥동 212</b><br>         공시지가: 1,027,000원/㎡<br>         최근접 IC: 대전IC (4.78km)                  </div>`)[0];
+                popup_5cf6b9e3526a249057fc12ca11dcfbfb.setContent(html_5382c68a49c1b12f875aece80bcbe57e);
+            
+        
+
+        marker_930481cbff048cb3bd8ba5bce681462c.bindPopup(popup_5cf6b9e3526a249057fc12ca11dcfbfb)
+        ;
+
+        
+    
+    
+            marker_930481cbff048cb3bd8ba5bce681462c.bindTooltip(
+                `<div>
+                     대전광역시 동구 신흥동 212
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_930481cbff048cb3bd8ba5bce681462c.setIcon(icon_16c4329ee5e8b7ca8d892bbe0fa6d7df);
+            
+    
+            var marker_0b12fbc574205830d6057f3a4558def9 = L.marker(
+                [36.36558558558555, 127.38948479852824],
+                {
+}
+            ).addTo(map_98989d331d741971440c89a3a51ac389);
+        
+    
+            var icon_0b8e9ea8b6f6d63903eb511d2e813d5f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1ec07022218abc9e40fb98d65220093b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ff01a2ddd84e564405911c715498a61c = $(`<div id="html_ff01a2ddd84e564405911c715498a61c" style="width: 100.0%; height: 100.0%;">         <b>대전광역시 서구 만년동 396</b><br>         공시지가: 450,700원/㎡<br>         최근접 IC: 북대전IC (5.14km)                  </div>`)[0];
+                popup_1ec07022218abc9e40fb98d65220093b.setContent(html_ff01a2ddd84e564405911c715498a61c);
+            
+        
+
+        marker_0b12fbc574205830d6057f3a4558def9.bindPopup(popup_1ec07022218abc9e40fb98d65220093b)
+        ;
+
+        
+    
+    
+            marker_0b12fbc574205830d6057f3a4558def9.bindTooltip(
+                `<div>
+                     대전광역시 서구 만년동 396
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0b12fbc574205830d6057f3a4558def9.setIcon(icon_0b8e9ea8b6f6d63903eb511d2e813d5f);
+            
+    
+            var marker_ebd6c4a39028abaf6a604c395badca50 = L.marker(
+                [36.36108108108105, 127.38948479852824],
+                {
+}
+            ).addTo(map_98989d331d741971440c89a3a51ac389);
+        
+    
+            var icon_88ebfd1c2d8302579c24d4dc45cd69e4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_52f811213fcd83accbcb99dd7803d9be = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_53d5c8692ccbb1ae2a5cc326b0e3636e = $(`<div id="html_53d5c8692ccbb1ae2a5cc326b0e3636e" style="width: 100.0%; height: 100.0%;">         <b>대전광역시 서구 둔산동 920</b><br>         공시지가: 5,058,000원/㎡<br>         최근접 IC: 유성IC (5.24km)                  </div>`)[0];
+                popup_52f811213fcd83accbcb99dd7803d9be.setContent(html_53d5c8692ccbb1ae2a5cc326b0e3636e);
+            
+        
+
+        marker_ebd6c4a39028abaf6a604c395badca50.bindPopup(popup_52f811213fcd83accbcb99dd7803d9be)
+        ;
+
+        
+    
+    
+            marker_ebd6c4a39028abaf6a604c395badca50.bindTooltip(
+                `<div>
+                     대전광역시 서구 둔산동 920
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ebd6c4a39028abaf6a604c395badca50.setIcon(icon_88ebfd1c2d8302579c24d4dc45cd69e4);
+            
+    
+            var marker_a25b33121bc5b7d6a5681be2577be2bd = L.marker(
+                [36.32954954954953, 127.40626319825228],
+                {
+}
+            ).addTo(map_98989d331d741971440c89a3a51ac389);
+        
+    
+            var icon_756f57bd87b6f380b138d8f7b24517eb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_84b865319e1a6adc442c6173b55f07f6 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2929b7b3a0e6a937cdd13bd841813f45 = $(`<div id="html_2929b7b3a0e6a937cdd13bd841813f45" style="width: 100.0%; height: 100.0%;">         <b>대전광역시 중구 용두동 116-21</b><br>         공시지가: 1,083,000원/㎡<br>         최근접 IC: 대전IC (5.50km)                  </div>`)[0];
+                popup_84b865319e1a6adc442c6173b55f07f6.setContent(html_2929b7b3a0e6a937cdd13bd841813f45);
+            
+        
+
+        marker_a25b33121bc5b7d6a5681be2577be2bd.bindPopup(popup_84b865319e1a6adc442c6173b55f07f6)
+        ;
+
+        
+    
+    
+            marker_a25b33121bc5b7d6a5681be2577be2bd.bindTooltip(
+                `<div>
+                     대전광역시 중구 용두동 116-21
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a25b33121bc5b7d6a5681be2577be2bd.setIcon(icon_756f57bd87b6f380b138d8f7b24517eb);
+            
+    
+            var marker_0bd9daa369dd32a32122cfd22ac629cf = L.marker(
+                [36.34306306306304, 127.39507759843626],
+                {
+}
+            ).addTo(map_98989d331d741971440c89a3a51ac389);
+        
+    
+            var icon_0933072898ecd7bfd949a9bebaf62980 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f93877fc43170d77dfce91acdcb671cd = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_14869b12ef689af092031aafb89daa6b = $(`<div id="html_14869b12ef689af092031aafb89daa6b" style="width: 100.0%; height: 100.0%;">         <b>대전광역시 서구 탄방동 69-1</b><br>         공시지가: 1,642,000원/㎡<br>         최근접 IC: 대전IC (5.51km)                  </div>`)[0];
+                popup_f93877fc43170d77dfce91acdcb671cd.setContent(html_14869b12ef689af092031aafb89daa6b);
+            
+        
+
+        marker_0bd9daa369dd32a32122cfd22ac629cf.bindPopup(popup_f93877fc43170d77dfce91acdcb671cd)
+        ;
+
+        
+    
+    
+            marker_0bd9daa369dd32a32122cfd22ac629cf.bindTooltip(
+                `<div>
+                     대전광역시 서구 탄방동 69-1
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0bd9daa369dd32a32122cfd22ac629cf.setIcon(icon_0933072898ecd7bfd949a9bebaf62980);
+            
+    
+            var marker_acc3d8ecc59ec4090bf77e78a6f211ba = L.marker(
+                [36.32054054054053, 127.3782991987122],
+                {
+}
+            ).addTo(map_98989d331d741971440c89a3a51ac389);
+        
+    
+            var icon_dd01a488cded765733d6d306551ce6b7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ef7bf388e9b70fd5d1ab0f5da8e43578 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b185f3e5d128af4760fadc789d84153d = $(`<div id="html_b185f3e5d128af4760fadc789d84153d" style="width: 100.0%; height: 100.0%;">         <b>대전광역시 서구 도마동 66-36</b><br>         공시지가: 729,000원/㎡<br>         최근접 IC: 서대전IC (5.57km)                  </div>`)[0];
+                popup_ef7bf388e9b70fd5d1ab0f5da8e43578.setContent(html_b185f3e5d128af4760fadc789d84153d);
+            
+        
+
+        marker_acc3d8ecc59ec4090bf77e78a6f211ba.bindPopup(popup_ef7bf388e9b70fd5d1ab0f5da8e43578)
+        ;
+
+        
+    
+    
+            marker_acc3d8ecc59ec4090bf77e78a6f211ba.bindTooltip(
+                `<div>
+                     대전광역시 서구 도마동 66-36
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_acc3d8ecc59ec4090bf77e78a6f211ba.setIcon(icon_dd01a488cded765733d6d306551ce6b7);
+            
+    
+            var marker_7b113cfe40f6b9938304403dfd06bbd0 = L.marker(
+                [36.32954954954953, 127.39507759843626],
+                {
+}
+            ).addTo(map_98989d331d741971440c89a3a51ac389);
+        
+    
+            var icon_87c7b79890e27c560228935579624224 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_bd6c231fd6da092e028ba9aba1152f0b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ddeccb18b31cf510234d1dfdaf60ec2f = $(`<div id="html_ddeccb18b31cf510234d1dfdaf60ec2f" style="width: 100.0%; height: 100.0%;">         <b>대전광역시 중구 태평동 365-33</b><br>         공시지가: 791,300원/㎡<br>         최근접 IC: 대전IC (6.27km)                  </div>`)[0];
+                popup_bd6c231fd6da092e028ba9aba1152f0b.setContent(html_ddeccb18b31cf510234d1dfdaf60ec2f);
+            
+        
+
+        marker_7b113cfe40f6b9938304403dfd06bbd0.bindPopup(popup_bd6c231fd6da092e028ba9aba1152f0b)
+        ;
+
+        
+    
+    
+            marker_7b113cfe40f6b9938304403dfd06bbd0.bindTooltip(
+                `<div>
+                     대전광역시 중구 태평동 365-33
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7b113cfe40f6b9938304403dfd06bbd0.setIcon(icon_87c7b79890e27c560228935579624224);
+            
+    
+            var marker_f3c233397078c7d406511d0a5641505a = L.marker(
+                [36.32954954954953, 127.38948479852824],
+                {
+}
+            ).addTo(map_98989d331d741971440c89a3a51ac389);
+        
+    
+            var icon_4dc5648649d598199ea2cc7ecf189002 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d9d5652bdd3ddd5cc3e173575a0ea548 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b98c274a27d0b9e23ebcf4e20bfcddd3 = $(`<div id="html_b98c274a27d0b9e23ebcf4e20bfcddd3" style="width: 100.0%; height: 100.0%;">         <b>대전광역시 서구 가장동 27-29</b><br>         공시지가: 627,300원/㎡<br>         최근접 IC: 유성IC (6.49km)                  </div>`)[0];
+                popup_d9d5652bdd3ddd5cc3e173575a0ea548.setContent(html_b98c274a27d0b9e23ebcf4e20bfcddd3);
+            
+        
+
+        marker_f3c233397078c7d406511d0a5641505a.bindPopup(popup_d9d5652bdd3ddd5cc3e173575a0ea548)
+        ;
+
+        
+    
+    
+            marker_f3c233397078c7d406511d0a5641505a.bindTooltip(
+                `<div>
+                     대전광역시 서구 가장동 27-29
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_f3c233397078c7d406511d0a5641505a.setIcon(icon_4dc5648649d598199ea2cc7ecf189002);
+            
+    
+            var marker_a350dc5e11d6c7f83fe5a15fa1b106e0 = L.marker(
+                [36.29351351351351, 127.40067039834427],
+                {
+}
+            ).addTo(map_98989d331d741971440c89a3a51ac389);
+        
+    
+            var icon_6d98f31d8f17e83e366fd3abeb05c919 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7b990a3bc67256f487936b60d0cd0908 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e809be122d33436850a5753ec23cb2f0 = $(`<div id="html_e809be122d33436850a5753ec23cb2f0" style="width: 100.0%; height: 100.0%;">         <b>대전광역시 중구 사정동 129</b><br>         공시지가: 86,500원/㎡<br>         최근접 IC: 서대전IC (6.56km)                  </div>`)[0];
+                popup_7b990a3bc67256f487936b60d0cd0908.setContent(html_e809be122d33436850a5753ec23cb2f0);
+            
+        
+
+        marker_a350dc5e11d6c7f83fe5a15fa1b106e0.bindPopup(popup_7b990a3bc67256f487936b60d0cd0908)
+        ;
+
+        
+    
+    
+            marker_a350dc5e11d6c7f83fe5a15fa1b106e0.bindTooltip(
+                `<div>
+                     대전광역시 중구 사정동 129
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a350dc5e11d6c7f83fe5a15fa1b106e0.setIcon(icon_6d98f31d8f17e83e366fd3abeb05c919);
+            
+</script>
+</html>
